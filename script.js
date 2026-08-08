@@ -1,0 +1,1 @@
+const m=document.getElementById('menu'),n=document.getElementById('nav');if(m)m.onclick=()=>{n.classList.toggle('open');m.textContent=n.classList.contains('open')?'×':'☰'};const f=document.getElementById('form');if(f)f.onsubmit=e=>{e.preventDefault();document.getElementById('note').textContent='Demo submitted — connect this form to WhatsApp or email.';f.reset()};
